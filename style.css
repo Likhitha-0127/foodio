@@ -1,0 +1,287 @@
+*, ::after, ::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 100px;
+  background-color: #ffeae0;
+  font-family: sans-serif;
+}
+
+/* Navbar */
+.nav {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 0;
+}
+
+.nav .logo h1 {
+  font-weight: 600;
+  color: #000;
+}
+
+.nav .logo b {
+  color: #ff511c;
+}
+
+.nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav ul li a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  font-size: 17px;
+  position: relative;
+}
+
+.nav ul li a.active::after {
+  content: '';
+  width: 50%;
+  height: 3px;
+  background-color: #ff511c;
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+}
+
+/* Auth buttons */
+.auth-buttons input {
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-left: 10px;
+}
+
+.signin {
+  background: transparent;
+  border: none;
+}
+
+.signup {
+  background: #ff511c;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+}
+
+/* Hero Section */
+.content {
+  display: grid;
+  grid-template-columns: 50% auto;
+  gap: 30px;
+  margin-top: 120px;
+  align-items: center;
+  width: 100%;
+}
+
+.content-left {
+  display: block;
+  width: 100%;
+}
+
+.content-left .info {
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.content-left .info h2 {
+  font-size: 60px;
+  margin-bottom: 30px;
+}
+
+.content-left .info p {
+  font-size: 23px;
+  line-height: 2pc;
+  margin-bottom: 30px;
+}
+
+.content-left button {
+  padding: 10px 23px;
+  background-color: #ff511c;
+  color: #fff;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.content-right img {
+  width: 400px;
+  height: auto;
+  position: relative;
+  user-select: none;
+  animation: rotate 10s linear infinite;
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Category Section */
+.category {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+
+.list-items {
+  width: 90%;
+  position: relative;
+  margin-top: 100px;
+}
+
+.list-items h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 70px;
+}
+
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.card {
+  width: 200px;
+  background: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  position: relative;
+  outline: 2px solid #faad96;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 20px 20px #faad96;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.card .food-title {
+  padding: 70px 0 10px;
+  text-align: center;
+}
+
+.card .food-title h1 {
+  font-size: 18px;
+}
+
+.card .desc-food {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 10px;
+  color: #3e3e3e;
+}
+
+.card .price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  padding: 0 5px;
+}
+
+.card .price span {
+  font-weight: bold;
+  color: #ff511c;
+}
+
+.card .price i {
+  font-size: 20px;
+  color: #ff511c;
+  cursor: pointer;
+}
+/* All previous styles are above — no change */
+/* Add below at the bottom of style.css */
+
+/* Footer Section */
+.footer {
+  background-color: #ff511c;
+  color: white;
+  padding: 50px 100px 20px;
+  margin-top: 100px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 30px;
+}
+
+.footer-about h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.footer-about p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-links h4,
+.footer-contact h4 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  border-bottom: 2px solid white;
+  width: fit-content;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.footer-contact p {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons i {
+  font-size: 20px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.social-icons i:hover {
+  color: #ffeae0;
+}
+
+.copyright {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 13px;
+}
